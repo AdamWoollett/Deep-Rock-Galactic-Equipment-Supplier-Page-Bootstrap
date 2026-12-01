@@ -11,6 +11,8 @@ A preview of what this project looks like when deployed can be viewed on Vercel 
 ## Project Structure
 ```
 Deep-Rock-Galactic-Equipment-Supplier-Page-Bootstrap/
+└─Project-Photos                                       # Screenshots of the project deployment on Vercel for easy reference
+├    └─ Reference_Image.png
 └─images/                                              # Images used in the application.
 ├    ├─ Mainbackground.jpg
 ├    ├─ blackoutstout.webp
