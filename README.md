@@ -17,3 +17,6 @@ Deep-Rock-Galactic-Equipment-Supplier-Page-Bootstrap/
 ├─ index.html                                          # Landing page.
 └─ style.css                                           # Styling for the page.
 ```
+
+## Installation
+The project files can be downloaded as-is, and the website can be launched by opening index.html in a web browser.
